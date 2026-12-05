@@ -20,7 +20,8 @@
 ### Задание 4
 Одним запросом получите активных покупателей, имена которых Kelly или Willie.
 
-![Uploading image.png…]()
+<img width="554" height="219" alt="image" src="https://github.com/user-attachments/assets/682fce11-6770-4a19-8e8c-ea57632f2d59" />
+
 
 Сформируйте вывод в результат таким образом:
 
